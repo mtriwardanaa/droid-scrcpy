@@ -68,5 +68,5 @@ dependencies {
     // Pure-Android ADB client (supports Wireless Debugging TLS 1.3 + SPAKE2 pairing)
     implementation("com.github.MuntashirAkon:libadb-android:3.1.1")
     implementation("com.github.MuntashirAkon:sun-security-android:1.1")
-    implementation("org.conscrypt:conscrypt-android:2.5.3")
+    implementation("org.conscrypt:conscrypt-android:2.10.0")
 }
