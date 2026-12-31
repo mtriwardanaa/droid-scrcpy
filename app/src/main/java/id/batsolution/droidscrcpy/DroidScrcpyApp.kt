@@ -1,4 +1,4 @@
-package com.droidscrcpy.app
+package id.batsolution.droidscrcpy
 
 import android.app.Application
 import java.io.File

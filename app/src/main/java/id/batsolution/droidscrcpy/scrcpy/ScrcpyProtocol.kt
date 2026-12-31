@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.scrcpy
+package id.batsolution.droidscrcpy.scrcpy
 
 import java.nio.ByteBuffer
 import java.nio.ByteOrder

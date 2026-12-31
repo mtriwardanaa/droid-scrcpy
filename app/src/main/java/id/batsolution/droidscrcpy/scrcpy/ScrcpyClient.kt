@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.scrcpy
+package id.batsolution.droidscrcpy.scrcpy
 
 import android.content.Context
 import android.media.AudioAttributes
@@ -11,8 +11,8 @@ import android.os.Build
 import android.util.Log
 import android.view.KeyEvent
 import android.view.Surface
-import com.droidscrcpy.app.adb.DroidAdbManager
-import com.droidscrcpy.app.data.StreamSettings
+import id.batsolution.droidscrcpy.adb.DroidAdbManager
+import id.batsolution.droidscrcpy.data.StreamSettings
 import io.github.muntashirakon.adb.AdbPairingRequiredException
 import io.github.muntashirakon.adb.AdbStream
 import java.io.BufferedInputStream

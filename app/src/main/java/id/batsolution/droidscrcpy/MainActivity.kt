@@ -1,4 +1,4 @@
-package com.droidscrcpy.app
+package id.batsolution.droidscrcpy
 
 import android.content.Intent
 import android.os.Bundle
@@ -23,16 +23,16 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.lifecycleScope
-import com.droidscrcpy.app.adb.DiscoveredAdbDevice
-import com.droidscrcpy.app.adb.DroidAdbManager
-import com.droidscrcpy.app.adb.LanAdbScanner
-import com.droidscrcpy.app.data.DeviceStore
-import com.droidscrcpy.app.data.SavedDevice
-import com.droidscrcpy.app.data.SettingsStore
-import com.droidscrcpy.app.data.StreamSettings
-import com.droidscrcpy.app.ui.DevicesScreen
-import com.droidscrcpy.app.ui.DroidScrcpyTheme
-import com.droidscrcpy.app.ui.RemoteActivity
+import id.batsolution.droidscrcpy.adb.DiscoveredAdbDevice
+import id.batsolution.droidscrcpy.adb.DroidAdbManager
+import id.batsolution.droidscrcpy.adb.LanAdbScanner
+import id.batsolution.droidscrcpy.data.DeviceStore
+import id.batsolution.droidscrcpy.data.SavedDevice
+import id.batsolution.droidscrcpy.data.SettingsStore
+import id.batsolution.droidscrcpy.data.StreamSettings
+import id.batsolution.droidscrcpy.ui.DevicesScreen
+import id.batsolution.droidscrcpy.ui.DroidScrcpyTheme
+import id.batsolution.droidscrcpy.ui.RemoteActivity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

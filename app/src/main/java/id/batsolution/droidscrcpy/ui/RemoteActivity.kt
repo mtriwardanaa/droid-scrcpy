@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.ui
+package id.batsolution.droidscrcpy.ui
 
 import android.annotation.SuppressLint
 import android.app.PictureInPictureParams
@@ -129,11 +129,11 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
-import com.droidscrcpy.app.data.DeviceStore
-import com.droidscrcpy.app.data.StreamSettings
-import com.droidscrcpy.app.scrcpy.RemoteAppInfo
-import com.droidscrcpy.app.scrcpy.ScrcpyClient
-import com.droidscrcpy.app.scrcpy.StreamStats
+import id.batsolution.droidscrcpy.data.DeviceStore
+import id.batsolution.droidscrcpy.data.StreamSettings
+import id.batsolution.droidscrcpy.scrcpy.RemoteAppInfo
+import id.batsolution.droidscrcpy.scrcpy.ScrcpyClient
+import id.batsolution.droidscrcpy.scrcpy.StreamStats
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

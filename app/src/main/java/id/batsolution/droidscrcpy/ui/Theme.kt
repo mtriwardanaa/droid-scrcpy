@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.ui
+package id.batsolution.droidscrcpy.ui
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography

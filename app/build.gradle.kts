@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.droidscrcpy.app"
+    namespace = "id.batsolution.droidscrcpy"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.droidscrcpy.app"
+        applicationId = "id.batsolution.droidscrcpy"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.data
+package id.batsolution.droidscrcpy.data
 
 import android.content.Context
 import org.json.JSONObject

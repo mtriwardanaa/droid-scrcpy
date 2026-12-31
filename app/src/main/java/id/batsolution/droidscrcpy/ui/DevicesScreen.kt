@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.ui
+package id.batsolution.droidscrcpy.ui
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -88,10 +88,10 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.droidscrcpy.app.R
-import com.droidscrcpy.app.adb.DiscoveredAdbDevice
-import com.droidscrcpy.app.data.SavedDevice
-import com.droidscrcpy.app.data.StreamSettings
+import id.batsolution.droidscrcpy.R
+import id.batsolution.droidscrcpy.adb.DiscoveredAdbDevice
+import id.batsolution.droidscrcpy.data.SavedDevice
+import id.batsolution.droidscrcpy.data.StreamSettings
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

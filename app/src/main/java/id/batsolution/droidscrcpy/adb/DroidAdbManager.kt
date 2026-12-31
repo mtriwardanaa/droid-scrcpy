@@ -1,4 +1,4 @@
-package com.droidscrcpy.app.adb
+package id.batsolution.droidscrcpy.adb
 
 import android.content.Context
 import android.os.Build
