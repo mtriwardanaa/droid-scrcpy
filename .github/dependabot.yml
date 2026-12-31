@@ -4,24 +4,17 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 2
     groups:
-      gradle-minor-and-patch:
+      gradle-patch:
         update-types:
-          - "minor"
           - "patch"
     ignore:
-      # Avoid breaking standalone major jumps (AGP 9 / Gradle 9 / Compose CalVer year jumps)
+      # Android Gradle Plugin, Gradle, Kotlin, Compose BOM, and AndroidX versions are tightly coupled.
+      # Upgrade them together manually; rely on Dependabot security alerts for urgent advisories.
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
-      # Keep coroutines aligned with the pinned Kotlin 2.0.21 compiler
-      - dependency-name: "org.jetbrains.kotlinx:kotlinx-coroutines-android"
-        update-types:
-          - "version-update:semver-minor"
-      # Keep conscrypt pinned to the version recommended by libadb-android unless a security advisory requires updating
-      - dependency-name: "org.conscrypt:conscrypt-android"
-        update-types:
           - "version-update:semver-minor"
 
   - package-ecosystem: "github-actions"
