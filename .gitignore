@@ -1,0 +1,32 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local SDK configuration & signing keys
+local.properties
+*.jks
+*.keystore
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+_ref/
+captures/
+*.apk
+*.aab
+
+# Duplicate root copy (bundled copy lives in app/src/main/assets/scrcpy-server.jar)
+/scrcpy-server.jar

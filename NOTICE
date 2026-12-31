@@ -1,0 +1,39 @@
+DroidScrcpy
+Copyright (C) 2026 Tri Wardana (mtriwardanaa)
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+------------------------------------------------------------------------
+Third-Party Components & Attributions
+------------------------------------------------------------------------
+
+1. scrcpy-server (v5.2)
+   Source:  https://github.com/Genymobile/scrcpy/releases/tag/v5.2
+   License: Apache License 2.0
+   Bundled unmodified at: app/src/main/assets/scrcpy-server.jar
+   SHA-256: 24c077cb675b72adfa759e9d46a561585201a999fba172e196de85c71aae7e56
+
+2. libadb-android (3.1.1)
+   Source:  https://github.com/MuntashirAkon/libadb-android
+   License: Dual-licensed GPL-3.0-or-later OR Apache-2.0
+   (Used under GPL-3.0-or-later in this project.)
+
+3. sun-security-android (1.1)
+   Source:  https://github.com/MuntashirAkon/sun-security-android
+   License: GPL-2.0 with Classpath Exception
+
+4. conscrypt-android (2.5.3)
+   Source:  https://github.com/google/conscrypt
+   License: Apache License 2.0
+
+5. AndroidX, Jetpack Compose & Kotlinx Coroutines
+   Source:  https://source.android.com / https://github.com/Kotlin/kotlinx.coroutines
+   License: Apache License 2.0

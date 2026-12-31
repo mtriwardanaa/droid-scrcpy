@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a bug, crash, connection failure, or device-specific issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and the steps that triggered it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DroidScrcpy version
+      placeholder: e.g. v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Controller device & Android version
+      placeholder: e.g. Pixel 7 / Android 15
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target device, Android version & ROM
+      placeholder: e.g. Samsung Galaxy A54 / Android 14 (One UI 6)
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection type
+      options:
+        - Wi-Fi LAN (Wireless Debugging TLS)
+        - Tailscale (Wireless Debugging TLS)
+        - Wi-Fi LAN (adb tcpip 5555)
+        - Tailscale (adb tcpip 5555)
+        - mDNS Auto-Scan
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message / Crash log / Logcat
+      description: Paste the error shown on screen or inside "Log Crash Terakhir".
+      render: text
