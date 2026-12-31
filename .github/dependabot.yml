@@ -4,10 +4,32 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 3
+    groups:
+      gradle-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      # Avoid breaking standalone major jumps (AGP 9 / Gradle 9 / Compose CalVer year jumps)
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
+      # Keep coroutines aligned with the pinned Kotlin 2.0.21 compiler
+      - dependency-name: "org.jetbrains.kotlinx:kotlinx-coroutines-android"
+        update-types:
+          - "version-update:semver-minor"
+      # Keep conscrypt pinned to the version recommended by libadb-android unless a security advisory requires updating
+      - dependency-name: "org.conscrypt:conscrypt-android"
+        update-types:
+          - "version-update:semver-minor"
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 2
+    groups:
+      github-actions:
+        patterns:
+          - "*"
